@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  background: #1c1018;
+  color: #f3e6ee;
+  font-family: "Frutiger", "Frutiger LT Std", "Myriad Pro", "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 4rem 1.5rem; }
+h1 { color: #f08a2c; font-size: 2.4rem; margin: 0 0 .25rem; }
+h2 { color: #e07ab8; font-size: 1.2rem; margin: 2rem 0 .4rem; }
+.sub { color: #b9a0b2; margin-top: 0; }
+a { color: #f0a35c; }
+.foot { margin-top: 3rem; font-size: .9rem; }
