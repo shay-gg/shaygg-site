@@ -17,3 +17,6 @@
 #lb .prev { left: .75rem; }
 #lb .next { right: .75rem; }
 @media (max-width: 40rem) { #lb .nav { width: 2.5rem; height: 3.5rem; font-size: 2rem; } }
+.grid a { position: relative; }
+.cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.6rem .6rem .45rem; background: linear-gradient(to top, rgba(28, 14, 34, .92), rgba(28, 14, 34, 0)); color: #f3e6ee; font-size: .85rem; line-height: 1.25; text-align: left; pointer-events: none; }
+#lb .lbcap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem; text-align: center; color: #f3e6ee; font-size: 1.05rem; background: linear-gradient(to top, rgba(28, 14, 34, .9), rgba(28, 14, 34, 0)); pointer-events: none; }
