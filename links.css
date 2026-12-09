@@ -1,0 +1,45 @@
+:root { --bg: #1c0e22; --ember: #f08a2c; --plum: #3a1f45; --plum2: #4b2859; --text: #f3e6ee; --muted: #b9a0b2; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Frutiger", "Frutiger LT Std", "Myriad Pro", "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+main {
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 2.5rem;
+  text-align: center;
+}
+.logo { width: min(100%, 22rem); height: auto; display: block; margin: 0 auto; }
+.sub { color: var(--muted); margin: .25rem 0 2rem; font-size: 1.05rem; }
+.links { display: flex; flex-direction: column; gap: .85rem; }
+.btn {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: .6rem;
+  padding: 1rem 1.25rem;
+  background: var(--plum);
+  border: 1.5px solid var(--plum2);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 1.15rem;
+  text-decoration: none;
+  transition: transform .15s ease, background .15s ease, border-color .15s ease;
+}
+.btn span { color: var(--muted); font-size: .85rem; }
+.btn:hover, .btn:focus-visible {
+  background: var(--plum2);
+  border-color: var(--ember);
+  transform: translateY(-2px);
+  outline: none;
+}
+.foot { margin-top: 2.5rem; font-size: .9rem; }
+.foot a { color: var(--muted); }
+.btn.feature { background: #f08a2c; border-color: #f08a2c; color: #1c0e22; font-weight: 400; }
+.btn.feature span { color: #3a1f45; }
+.btn.feature:hover, .btn.feature:focus-visible { background: #f5a050; border-color: #f5a050; }
